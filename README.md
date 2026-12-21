@@ -16,7 +16,6 @@ You can also choose your Elo rating, which you can change whenever you want, as 
 
 **FUTURE ADDITIONS**
 -
-Improved interface, more languages, better bot difficulty selection, piece customization, the ability to create an account and a leaderboard.
 
 **CONTACT & SUGGESTIONS**
 
